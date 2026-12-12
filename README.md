@@ -26,7 +26,7 @@ The project includes database design, dimensional modeling, Extract-Transform-Lo
 
 **Course:** Data Warehousing / Data Architecture
 
----
+----
 
 ## 📑 Table of Contents
 
